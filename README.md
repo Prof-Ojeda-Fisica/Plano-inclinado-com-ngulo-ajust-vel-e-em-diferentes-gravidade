@@ -1,4 +1,4 @@
-Um objeto desce um plano inclinado com ângulo ajustável, mostrando a velocidade instantânea e 
+Neste Simulador um objeto desce um plano inclinado com ângulo ajustável, mostrando a velocidade instantânea e 
 simulando gravidades como da: Terra, Marte, Vênus, Mércurio, Lua e Ceres.
 
 Mostrar que a descida de um objeto sob a ação de diferentes aceleração de gravidade, com ângulo de inclinação, gera uma aceleração e velocidades
